@@ -5,3 +5,5 @@ Sur ce wiki tu pourras retrouver toutes sortes d'informations à propos du mappi
 Si tu as des questions au sujet du projet, n'hésite surtout pas à envoyer un message à Pachiru via le chat in-game d'osu!
 
 Ce projet est mis en place par Pachiru. 
+
+## test
